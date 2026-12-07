@@ -29,8 +29,10 @@ Every result can also be opened as a visual report on kant.dev.
 
 ## About
 
-Built by Philipp Kant at [kant.dev](https://kant.dev), a technical
-partner for AI, MDM/PIM, and business automation. Questions or a check
-that misreads a site: [philipp@kant.dev](mailto:philipp@kant.dev).
+Built by Philipp Kant at [kant.dev](https://kant.dev). kant.dev is a
+technical partner for AI agents, MDM/PIM, and business automation,
+building digital systems that connect data, tools, and workflows.
+Questions or a check that misreads a site:
+[philipp@kant.dev](mailto:philipp@kant.dev).
 
 MIT licensed.
