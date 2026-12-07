@@ -103,6 +103,6 @@ except the crawler check, which returns a `stance` instead. Then:
   with web search directly.
 
 Built and run by [kant.dev](https://kant.dev), a technical partner for
-AI, MDM/PIM, and business automation. Background:
+AI agents, MDM/PIM, and business automation. Background:
 [What is an agent-friendly website?](https://kant.dev/blog/what-is-an-agent-friendly-website/)
 and [Can AI crawlers read JavaScript?](https://kant.dev/blog/can-ai-crawlers-read-javascript/)
